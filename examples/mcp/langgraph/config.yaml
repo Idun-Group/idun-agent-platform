@@ -19,3 +19,9 @@ mcp_servers:
   - name: data-gouv
     transport: streamable_http
     url: https://mcp.data.gouv.fr/mcp
+
+  - name: floo
+    transport: streamable_http
+    url: https://api.getfloo.com/mcp
+    headers:
+      Authorization: "Bearer <redacted>"
